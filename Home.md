@@ -1,5 +1,10 @@
 #Compatibility Layer Script for iMacros
 [legacy.user.js](http://binary-com.github.io/imacros/legacy.user.js) an effort to make the [new trading page of binary.com](https://www.binary.com/trading) compatible with iMacros scripts already written for its [legacy trading page](https://www.binary.com/d/trade.cgi). It's a Greasemonkey style user script that supposed to be used in the user script managers available for the browsers. 
+
+**The current version only supports Up/Down -> Rise/Fall type of the market Random.**
+
+Current version of this script only implements the key elements usually used by imacros scripts and **does not implement the legacy page features completely**. It is recommended to **test your imacros script with virtual money** before using the script to trade with real money to make sure your script works as expected.
+For a list of supported elements click [here](https://github.com/binary-com/imacros/wiki/Supported-Elements).
 ##How to install or update the script
 ###Prerequisites
 ####Firefox
